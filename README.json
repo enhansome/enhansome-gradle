@@ -73,11 +73,11 @@
                 "id": 34685800,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T10:40:04Z",
-                "open_issues": 249,
+                "last_commit": "2026-11-29T07:30:51Z",
+                "open_issues": 250,
                 "owner": "diffplug",
                 "repo": "spotless",
-                "stars": 5744,
+                "stars": 5743,
                 "topics": [
                   "css",
                   "formatter",
@@ -1505,7 +1505,7 @@
                 "open_issues": 59,
                 "owner": "ben-manes",
                 "repo": "gradle-versions-plugin",
-                "stars": 4092,
+                "stars": 4091,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:49.450Z"
@@ -2276,7 +2276,7 @@
                 "id": 42682769,
                 "language": "Groovy",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:37:24Z",
+                "last_commit": "2026-11-29T16:18:49Z",
                 "open_issues": 117,
                 "owner": "palantir",
                 "repo": "gradle-docker",
@@ -2441,7 +2441,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:40:48.148Z",
+    "last_updated": "2026-11-29T18:01:46.313Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Gradle plugins and resources for a better development workflow automation.",
