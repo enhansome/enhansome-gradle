@@ -74,10 +74,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T07:30:51Z",
-                "open_issues": 250,
+                "open_issues": 251,
                 "owner": "diffplug",
                 "repo": "spotless",
-                "stars": 5743,
+                "stars": 5746,
                 "topics": [
                   "css",
                   "formatter",
@@ -987,7 +987,7 @@
                     "open_issues": 22,
                     "owner": "Triple-T",
                     "repo": "gradle-play-publisher",
-                    "stars": 4321,
+                    "stars": 4322,
                     "topics": [
                       "android",
                       "android-development",
@@ -1925,7 +1925,7 @@
                 "open_issues": 136,
                 "owner": "researchgate",
                 "repo": "gradle-release",
-                "stars": 889,
+                "stars": 890,
                 "topics": [
                   "gradle-plugin",
                   "gradle-release",
@@ -2256,7 +2256,7 @@
                 "open_issues": 20,
                 "owner": "bmuschko",
                 "repo": "gradle-docker-plugin",
-                "stars": 1236,
+                "stars": 1237,
                 "topics": [
                   "docker",
                   "gradle-plugin"
@@ -2276,7 +2276,7 @@
                 "id": 42682769,
                 "language": "Groovy",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:18:49Z",
+                "last_commit": "2026-11-30T22:37:06Z",
                 "open_issues": 117,
                 "owner": "palantir",
                 "repo": "gradle-docker",
@@ -2441,7 +2441,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:01:46.313Z",
+    "last_updated": "2026-11-30T22:46:41.952Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Gradle plugins and resources for a better development workflow automation.",
