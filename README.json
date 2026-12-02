@@ -74,10 +74,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T07:30:51Z",
-                "open_issues": 251,
+                "open_issues": 252,
                 "owner": "diffplug",
                 "repo": "spotless",
-                "stars": 5746,
+                "stars": 5748,
                 "topics": [
                   "css",
                   "formatter",
@@ -987,7 +987,7 @@
                     "open_issues": 22,
                     "owner": "Triple-T",
                     "repo": "gradle-play-publisher",
-                    "stars": 4322,
+                    "stars": 4323,
                     "topics": [
                       "android",
                       "android-development",
@@ -1126,7 +1126,7 @@
                     "open_issues": 63,
                     "owner": "pedrovgs",
                     "repo": "Shot",
-                    "stars": 1205,
+                    "stars": 1206,
                     "topics": [
                       "android",
                       "gradle-plugin",
@@ -1505,7 +1505,7 @@
                 "open_issues": 59,
                 "owner": "ben-manes",
                 "repo": "gradle-versions-plugin",
-                "stars": 4091,
+                "stars": 4092,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:49.450Z"
@@ -2276,7 +2276,7 @@
                 "id": 42682769,
                 "language": "Groovy",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T22:37:06Z",
+                "last_commit": "2026-12-02T06:10:31Z",
                 "open_issues": 117,
                 "owner": "palantir",
                 "repo": "gradle-docker",
@@ -2441,7 +2441,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:46:41.952Z",
+    "last_updated": "2026-12-02T07:05:36.354Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Gradle plugins and resources for a better development workflow automation.",
